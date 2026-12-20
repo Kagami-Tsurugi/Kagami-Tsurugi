@@ -19,6 +19,4 @@
 Traducción al español de [Expressive Cutout](https://github.com/EvanKoe/expressive-cutout)
 
 
-## 📫 Contacto
-- [Kagami Tsurugi](https://github.com/Kagami-Tsurugi)
-- [Instagram](https://www.instagram.com/eduardo.lopez.161)
+### Perdón por no ser como los demás 🥺
